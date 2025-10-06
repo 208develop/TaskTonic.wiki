@@ -12,7 +12,7 @@ The framework provides powerful, built-in support for concurrency. While it does
 multi-threading support is available if you need it. Agents are equipped with built-in timers and state machines to help
 you build complex logic quickly and reliably.
 
-A key feature is the management of agent hierarchies. If a task becomes too large for a single `Tonic`, you can easily
+A key feature is the management of agent hierarchies. If a task becomes too large for a single `[Tonic]`, you can easily
 divide the work among sub-agents. The framework's `Ledger` ensures that when a `Tonic` completes its task, it is cleanly
 shut down along with its entire tree of sub-agents, preventing resource leaks.
 
@@ -41,3 +41,5 @@ lexicon.
 | Action            | `Sparkle`        | A `Sparkle` is the smallest, non-interruptible unit of work. It's a single, brilliant flash of activity—the "effervescence"—that drives the application forward.                                |
 | Administration    | `Ledger`         | The `Ledger` is the authoritative register where all `Tonics` are tracked. It's the reliable source of truth for the status of the entire system, managing agent lifecycles.                    |
 | Dispatcher        | `Catalyst`       | The `Catalyst` is the engine that starts the reaction. It's the component that orchestrates the execution of all `Sparkles`, assigning them to `Tonics` and accelerating the entire process.    |
+
+[Tonic]:ttTonic-class
