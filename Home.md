@@ -12,7 +12,7 @@ The framework provides powerful, built-in support for concurrency. While it does
 multi-threading support is available if you need it. Agents are equipped with built-in timers and state machines to help
 you build complex logic quickly and reliably.
 
-A key feature is the management of agent hierarchies. If a task becomes too large for a single `[Tonic]`, you can easily
+A key feature is the management of agent hierarchies. If a task becomes too large for a single [Tonic], you can easily
 divide the work among sub-agents. The framework's `Ledger` ensures that when a `Tonic` completes its task, it is cleanly
 shut down along with its entire tree of sub-agents, preventing resource leaks.
 
